@@ -1,0 +1,7 @@
+interface:
+  display_name: "Interrogate"
+  short_description: "Run interrogate, adversarial review, multi-model review,..."
+  default_prompt: "Use $interrogate to apply this workflow: Run interrogate, adversarial review, multi-model review,."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Setup pstack"
+  short_description: "Configure models and a reasoning budget per role for..."
+  default_prompt: "Use $setup-pstack to apply this workflow: Configure models and a reasoning budget per role for."
+
+policy:
+  allow_implicit_invocation: true

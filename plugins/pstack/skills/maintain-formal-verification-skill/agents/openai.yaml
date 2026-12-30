@@ -1,0 +1,7 @@
+interface:
+  display_name: "Maintain Formal Verification Skill"
+  short_description: "Bring a project's formal verification back in line with the..."
+  default_prompt: "Use $maintain-formal-verification-skill to apply this workflow: Bring a project's formal verification back in line with the."
+
+policy:
+  allow_implicit_invocation: false

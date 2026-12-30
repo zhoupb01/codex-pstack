@@ -1,0 +1,7 @@
+interface:
+  display_name: "Make Bot UI"
+  short_description: "Run building a custom UI (page, dashboard, buttons) that..."
+  default_prompt: "Use $make-bot-ui to apply this workflow: Run building a custom UI (page, dashboard, buttons) that."
+
+policy:
+  allow_implicit_invocation: false

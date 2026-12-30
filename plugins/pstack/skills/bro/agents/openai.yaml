@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bro"
+  short_description: "Restate the last message in plain human language, with no..."
+  default_prompt: "Use $bro to apply this workflow: Restate the last message in plain human language, with no."
+
+policy:
+  allow_implicit_invocation: false

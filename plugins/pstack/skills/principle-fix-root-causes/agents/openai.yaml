@@ -1,0 +1,7 @@
+interface:
+  display_name: "Principle: Fix Root Causes"
+  short_description: "Principle: Fix Root Causes workflow for pstack"
+  default_prompt: "Use $principle-fix-root-causes to apply this workflow: Principle: Fix Root Causes workflow for pstack."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Swarm"
+  short_description: "Fan out N parallel workers, drain them, and return one report"
+  default_prompt: "Use $swarm to apply this workflow: Fan out N parallel workers, drain them, and return one report."
+
+policy:
+  allow_implicit_invocation: false

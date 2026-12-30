@@ -1,0 +1,7 @@
+interface:
+  display_name: "Create Formal Verification Skill"
+  short_description: "Generate a project-local skill that formally verifies the..."
+  default_prompt: "Use $create-formal-verification-skill to apply this workflow: Generate a project-local skill that formally verifies the."
+
+policy:
+  allow_implicit_invocation: false

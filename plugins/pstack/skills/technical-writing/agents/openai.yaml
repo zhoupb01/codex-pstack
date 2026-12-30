@@ -1,0 +1,7 @@
+interface:
+  display_name: "Technical Writing"
+  short_description: "Layered technical-writing standard: Diátaxis structure,..."
+  default_prompt: "Use $technical-writing to apply this workflow: Layered technical-writing standard: Diátaxis structure,."
+
+policy:
+  allow_implicit_invocation: false

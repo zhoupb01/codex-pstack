@@ -1,0 +1,7 @@
+interface:
+  display_name: "No Prose"
+  short_description: "Audit unstructured agent-facing prose, replace enforceable..."
+  default_prompt: "Use $no-prose to apply this workflow: Audit unstructured agent-facing prose, replace enforceable."
+
+policy:
+  allow_implicit_invocation: false

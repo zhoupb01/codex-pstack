@@ -1,0 +1,6 @@
+interface:
+  display_name: "pstack"
+  short_description: "Rigorous engineering playbooks and principles"
+  icon_large: "./assets/logo.png"
+  brand_color: "#EAB308"
+  default_prompt: "Use $poteto-mode to plan, implement, and verify this engineering task."

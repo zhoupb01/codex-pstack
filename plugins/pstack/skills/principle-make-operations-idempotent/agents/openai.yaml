@@ -1,0 +1,7 @@
+interface:
+  display_name: "Principle: Make Operations Idempotent"
+  short_description: "Apply when designing commands, lifecycle steps, or..."
+  default_prompt: "Use $principle-make-operations-idempotent to apply this workflow: Apply when designing commands, lifecycle steps, or."
+
+policy:
+  allow_implicit_invocation: false

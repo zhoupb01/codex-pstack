@@ -1,0 +1,45 @@
+{
+  "name": "pstack",
+  "version": "0.16.0",
+  "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+  "author": {
+    "name": "Lauren Tan",
+    "url": "https://x.com/poteto"
+  },
+  "homepage": "https://github.com/zhoupb01/codex-pstack",
+  "repository": "https://github.com/zhoupb01/codex-pstack",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "workflow",
+    "principles",
+    "subagents",
+    "code-review",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "onboardingSkill": "./skills/setup-pstack/SKILL.md",
+  "interface": {
+    "displayName": "pstack",
+    "shortDescription": "Rigorous engineering playbooks, principles, and review panels",
+    "longDescription": "Native ChatGPT and Codex port of Lauren Tan's pstack: 60 skills, 24 engineering principles, 22 playbooks, and dedicated subagents (poteto-agent and comment-sicko) for writing less, higher-quality, verified code.",
+    "developerName": "Lauren Tan",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/zhoupb01/codex-pstack",
+    "defaultPrompt": [
+      "Use $setup-pstack to configure models and reasoning budget",
+      "Use $poteto-mode to reproduce, root-cause, and fix a bug",
+      "Use $interrogate to review this branch with parallel agents"
+    ],
+    "brandColor": "#EAB308",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

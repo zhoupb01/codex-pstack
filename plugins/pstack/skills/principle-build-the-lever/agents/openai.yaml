@@ -1,0 +1,7 @@
+interface:
+  display_name: "Principle: Build The Lever"
+  short_description: "Apply to any non-trivial work, not just bulk work: edits,..."
+  default_prompt: "Use $principle-build-the-lever to apply this workflow: Apply to any non-trivial work, not just bulk work: edits,."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Automate Me"
+  short_description: "Run automate me, create/update/refresh my -mode skill,..."
+  default_prompt: "Use $automate-me to apply this workflow: Run automate me, create/update/refresh my -mode skill,."
+
+policy:
+  allow_implicit_invocation: false

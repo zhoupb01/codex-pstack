@@ -1,0 +1,7 @@
+interface:
+  display_name: "Principle: Boundary Discipline"
+  short_description: "Apply when wiring validation, error handling, or framework..."
+  default_prompt: "Use $principle-boundary-discipline to apply this workflow: Apply when wiring validation, error handling, or framework."
+
+policy:
+  allow_implicit_invocation: false

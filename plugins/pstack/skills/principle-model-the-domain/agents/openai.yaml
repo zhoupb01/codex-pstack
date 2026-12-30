@@ -1,0 +1,7 @@
+interface:
+  display_name: "Principle: Model The Domain"
+  short_description: "Apply when writing stateful logic, or when code branches a..."
+  default_prompt: "Use $principle-model-the-domain to apply this workflow: Apply when writing stateful logic, or when code branches a."
+
+policy:
+  allow_implicit_invocation: false

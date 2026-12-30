@@ -1,0 +1,7 @@
+interface:
+  display_name: "How"
+  short_description: "Run how does X work, code walkthroughs before changing..."
+  default_prompt: "Use $how to apply this workflow: Run how does X work, code walkthroughs before changing."
+
+policy:
+  allow_implicit_invocation: false

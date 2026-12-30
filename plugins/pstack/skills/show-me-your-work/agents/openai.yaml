@@ -1,0 +1,7 @@
+interface:
+  display_name: "Show Me Your Work"
+  short_description: "Keep a reviewable decision trail for long-running or..."
+  default_prompt: "Use $show-me-your-work to apply this workflow: Keep a reviewable decision trail for long-running or."
+
+policy:
+  allow_implicit_invocation: false

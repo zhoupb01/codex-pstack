@@ -1,0 +1,7 @@
+interface:
+  display_name: "Create Verification Skill"
+  short_description: "Generate a project-local verification skill that drives your..."
+  default_prompt: "Use $create-verification-skill to apply this workflow: Generate a project-local verification skill that drives your."
+
+policy:
+  allow_implicit_invocation: false

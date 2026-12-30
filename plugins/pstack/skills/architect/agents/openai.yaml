@@ -1,0 +1,7 @@
+interface:
+  display_name: "Architect"
+  short_description: "Sketch types, signatures, and module structure before code,..."
+  default_prompt: "Use $architect to apply this workflow: Sketch types, signatures, and module structure before code,."
+
+policy:
+  allow_implicit_invocation: false
